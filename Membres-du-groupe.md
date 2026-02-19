@@ -1,6 +1,6 @@
-AMOURA Lidia - P2514081 - lidia.amoura@etu.univ-lyon1.fr - NUM DE TEL
-BELKACEMI Kamelia - P2513327 - kamelia.belkacemi@etu.univ-lyon1.fr - NUM DE TEL
-BOURBITA Fedi - P2210844 - fedi.bourbita@etu.univ-lyon1.fr - NUM DE TEL
-KOUAME Come - P2209838 - come.kouame@etu.univ-lyon1.fr - 06.48.36.47.08
-LORTON Alexis - P2103267 - alexis.lorton@etu.univ-lyon1.fr - 07.85.65.92.81
+AMOURA Lidia - P2514081 - lidia.amoura@etu.univ-lyon1.fr - NUM DE TEL \
+BELKACEMI Kamelia - P2513327 - kamelia.belkacemi@etu.univ-lyon1.fr - NUM DE TEL \
+BOURBITA Fedi - P2210844 - fedi.bourbita@etu.univ-lyon1.fr - NUM DE TEL \
+KOUAME Come - P2209838 - come.kouame@etu.univ-lyon1.fr - 06.48.36.47.08 \
+LORTON Alexis - P2103267 - alexis.lorton@etu.univ-lyon1.fr - 07.85.65.92.81 \
 MOREL Louis - P2100444 - louis.morel@etu.univ-lyon1.fr - 06.12.72.78.77
