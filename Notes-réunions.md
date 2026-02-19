@@ -14,7 +14,12 @@ Nous organiserons **deux réunions par semaine** :
 
 ## 🗓 Planning
 
-### Mardi 24/02 : Pas de réunion
+### Jeudi 19/02
+**Objectifs :**
+- Finir le Jalon 1
+- Approfondir le wiki
+
+### Vendredi 20/02 : Pas de réunion
 
 ### Mardi 24/02
 **Objectifs :**
