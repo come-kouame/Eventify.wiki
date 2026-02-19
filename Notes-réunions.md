@@ -1,5 +1,29 @@
-On essaiera de faire **2 réunions par semaine**. une le mardi en début de séance, une le vendredi en fin de séance. On se fixe des objectifs le mardi, on fait le point vendredi.
+# Organisation des réunions
 
-Pas de réunion vendredi 19/02.
+## Fréquence
 
-Mardi 24/02 :
+Nous organiserons **deux réunions par semaine** :
+
+- **Mardi (début de séance)**  
+  → Définition des objectifs de la semaine
+
+- **Vendredi (fin de séance)**  
+  → Bilan des objectifs et suivi de l’avancement
+
+---
+
+## 🗓 Planning
+
+### Mardi 24/02 : Pas de réunion
+
+### Mardi 24/02
+**Objectifs :**
+- 
+- 
+- 
+
+### Vendredi 27/02
+**Bilan :**
+- 
+- 
+- 
