@@ -15,8 +15,8 @@ Nous organiserons **deux réunions par semaine** :
 ## 🗓 Planning
 
 ### Jeudi 19/02
-**Présenciel :** Alexis, Come, Louis
-**Distanciel :** Personne
+**Présenciel :** Alexis, Come, Louis \
+**Distanciel :** Personne \
 **Objectifs :**
 - Finir le Jalon 1
 - Approfondir le wiki
