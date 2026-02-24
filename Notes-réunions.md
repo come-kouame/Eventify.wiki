@@ -23,11 +23,13 @@ Nous organiserons **deux réunions par semaine** :
 
 ### Vendredi 20/02 : Pas de réunion
 
-### Mardi 24/02
+### Mardi 24/02 : Pas de réunion (manque de personnes présentes)
+**Présenciel :** Come \
+**Distanciel :** Personne \
 **Objectifs :**
-- 
-- 
-- 
+- Commencer le Jalon 2 
+- Organisation et distribution de rôles
+- Travailler sur UX de l'application
 
 ### Vendredi 27/02
 **Bilan :**
