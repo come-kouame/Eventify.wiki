@@ -42,3 +42,4 @@ Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mi
 
 Lien du sujet : [https://forge.univ-lyon1.fr/m1if10/2025](https://forge.univ-lyon1.fr/m1if10/2025) \
 Lien du groupe de discussion : [https://chat.info.univ-lyon1.fr/mif10-2025/channels/g16](https://chat.info.univ-lyon1.fr/mif10-2025/channels/g16)
+Lien du Figma (maquette) : [https://www.figma.com/design/R1gj9MncWCvok6RoOoJMKB/Sans-titre?node-id=0-1&t=zUDXl2YNt0Vine40-1](https://www.figma.com/design/R1gj9MncWCvok6RoOoJMKB/Sans-titre?node-id=0-1&t=zUDXl2YNt0Vine40-1)
