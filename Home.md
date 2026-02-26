@@ -1,0 +1,44 @@
+# Groupe G16 - Eventify
+
+Eventify est une application Web destiné aux BDE afin de gérer leurs évènements \
+Objectifs :
+
+- Créer un évènement
+- Inscription des organisateurs
+- Inscription des participants
+- Mur de bloc note
+- Description de l'évènement (Nom, lieu, dates, prix, etc.)
+- Sondages
+- ... À venir
+
+# Auteurs
+
+Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Membres-du-groupe)
+
+# Table des matières
+
+* [Jalon 1](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-1)
+  * Préparation du projet
+  * Création/aménagement du GIT
+  * Mise en page du wiki
+* [Jalon 2](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-2)
+  * À venir...
+* [Jalon 3](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-3)
+  * À venir...
+* [Jalon 4](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-4)
+  * À venir...
+* [Jalon 5](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-5)
+  * À venir...
+* [Jalon 6](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-6)
+  * À venir...
+* [Notes de réunion](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions)
+  * 19/02/26
+  * À venir...
+* [Labels](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Labels)
+* [Idées design](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Id%C3%A9es/Id%C3%A9es-structure?redirected_from=Id%C3%A9es-design)
+* [Idées structure](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Id%C3%A9es/Id%C3%A9es-structure?redirected_from=Id%C3%A9es-structure)
+
+# Liens utiles
+
+Lien du sujet : [https://forge.univ-lyon1.fr/m1if10/2025](https://forge.univ-lyon1.fr/m1if10/2025) \
+Lien du groupe de discussion : [https://chat.info.univ-lyon1.fr/mif10-2025/channels/g16](https://chat.info.univ-lyon1.fr/mif10-2025/channels/g16)
