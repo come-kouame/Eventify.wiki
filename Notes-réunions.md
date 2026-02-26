@@ -4,35 +4,54 @@
 
 Nous organiserons **deux réunions par semaine** :
 
-- **Mardi (début de séance)**  
+- **Mardi (début de séance)**\
   → Définition des objectifs de la semaine
-
-- **Vendredi (fin de séance)**  
+- **Vendredi (fin de séance)**\
   → Bilan des objectifs et suivi de l’avancement
 
 ---
 
-## 🗓 Planning
+## :calendar_spiral: Planning
 
 ### Jeudi 19/02
+
 **Présenciel :** Alexis, Come, Louis \
 **Distanciel :** Personne \
 **Objectifs :**
+
 - Finir le Jalon 1
 - Approfondir le wiki
 
 ### Vendredi 20/02 : Pas de réunion
 
 ### Mardi 24/02 : Pas de réunion (manque de personnes présentes)
+
 **Présenciel :** Come \
 **Distanciel :** Personne \
 **Objectifs :**
-- Commencer le Jalon 2 
+
+- Commencer le Jalon 2
 - Organisation et distribution de rôles
 - Travailler sur UX de l'application
 
-### Vendredi 27/02
+### Jeudi 26/02
+
+**Présenciel :** Alexis, Come \
+**Distanciel :** Louis \
+**Objectifs :**
+
+- Commencer Jalon 2
+- Organisation et distribution de rôles
+- Travailler sur UX de l'application 
+
 **Bilan :**
-- 
+- Jalon 2 : Louis travaille sur la maquette de l'application, Alexis sur le schéma entité-associations de la BD, Côme sur les User stories.
+- Répartition des rôles : Louis s'occupera du front, Côme de la VM / Back, Alexis est plus polyvalent donc il pourra soutenir chaque partie.
+- Choix des technologies : On réfléchira plus dessus Vendredi 27/02, pour l'instant on pense travailler en Java/JavaScript mais le sujet est encore à débat, surtout concernant la BD.
+
+### Vendredi 27/02
+
+## **Bilan :**
+
 - 
 - 
