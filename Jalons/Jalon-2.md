@@ -1,9 +1,9 @@
-* Organisation du travail de groupe
-* Phase de conception orientée-usages
+* Organisation du travail de groupe **FAIT**
+* Phase de conception orientée-usages 
 * Choix technologiques et mise en place des environnements de développements sur vos machines personnelles
 * Jalon 2 :
   * Modalité de travail en groupe (page équipe du wiki mise à jour en fonction)
-    * Rôles dans l’équipe,
+    * Rôles dans l’équipe 
     * Organisation interne définie
   * Objectifs et cible utilisateur définie (2 ou 3 paragraphes sur la page d'accueil du wiki)
   * Partie UX sur le wiki :
