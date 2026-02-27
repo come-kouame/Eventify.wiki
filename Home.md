@@ -11,6 +11,8 @@ Objectifs :
 - Sondages
 - ... À venir
 
+L'application est cherche à aider les membres d'une association dans l'organisation d'événements, qu'il soient organisateurs ou simple membres.
+
 # Auteurs
 
 Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Membres-du-groupe)
@@ -41,6 +43,6 @@ Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mi
 
 # Liens utiles
 
-Lien du sujet : [https://forge.univ-lyon1.fr/m1if10/2025](https://forge.univ-lyon1.fr/m1if10/2025) \
-Lien du groupe de discussion : [https://chat.info.univ-lyon1.fr/mif10-2025/channels/g16](https://chat.info.univ-lyon1.fr/mif10-2025/channels/g16) \
-Lien du Figma (maquette) : [https://www.figma.com/design/R1gj9MncWCvok6RoOoJMKB/Eventify?node-id=0-1&p=f](https://www.figma.com/design/R1gj9MncWCvok6RoOoJMKB/Eventify?node-id=0-1&p=f) \
+Lien du sujet : https://forge.univ-lyon1.fr/m1if10/2025 \
+Lien du groupe de discussion : https://chat.info.univ-lyon1.fr/mif10-2025/channels/g16 \
+Lien du Figma (maquette) : https://www.figma.com/design/R1gj9MncWCvok6RoOoJMKB/Eventify?node-id=0-1&p=f
