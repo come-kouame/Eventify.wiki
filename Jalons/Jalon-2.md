@@ -8,5 +8,5 @@
   * Objectifs et cible utilisateur définie (2 ou 3 paragraphes sur la page d'accueil du wiki)
   * Partie UX sur le wiki :
     * Cas d’utilisations principaux de l'application (ensemble de user stories)
-    * Maquettes écrans de l'application (restez simple, il faudra les coder plus tard)
+    * Maquettes écrans de l'application (restez simple, il coder plus tard) **FAIT**
   * Des issues décrivant les user stories (si ce n'est pas sur le wiki)
