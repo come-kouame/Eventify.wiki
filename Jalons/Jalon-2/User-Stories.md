@@ -21,6 +21,10 @@ En tant qu'organisateur,
 Je veux me porter volontaire,  
 Afin de superviser un événement.
 
+En tant qu'organisateur,  
+Je veux accéder à la liste des utilisateurs inscrits à un événement,  
+Afin de savoir qui viendra le jour de l'événement.
+
 En tant qu'administrateur,  
 Je veux valider des événements proposés,  
 Afin de les afficher sur la page du site.
