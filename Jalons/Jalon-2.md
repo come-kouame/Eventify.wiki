@@ -1,5 +1,5 @@
 * Organisation du travail de groupe **FAIT**
-* Phase de conception orientée-usages 
+* Phase de conception orientée-usages **FAIT**
 * Choix technologiques et mise en place des environnements de développements sur vos machines personnelles
 * Jalon 2 :
   * Modalité de travail en groupe (page équipe du wiki mise à jour en fonction)
