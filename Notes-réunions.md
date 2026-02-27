@@ -51,7 +51,24 @@ Nous organiserons **deux réunions par semaine** :
 
 ### Vendredi 27/02
 
-## **Bilan :**
+**Présenciel :** Alexis, Come, Louis \
+**Distanciel :** Personne \
+**Objectifs :**
 
-- 
-- 
+- Finir le Jalon 2
+- Finir la maquette
+- Finir les choix des technologies
+- Finir les User stories
+
+## **Bilan :**
+Les objectifs fixés ont bien été réalisé. Nous avons préparé le terrain pour commencer le Jalon 3.
+
+### Mardi 17/03
+
+
+**Présenciel :** Alexis, Come, Louis \
+**Distanciel :** Personne \
+**Objectifs :**
+- Commencer Jalon 3
+- Configurer VM
+- Mettre en place l'intégration continue
