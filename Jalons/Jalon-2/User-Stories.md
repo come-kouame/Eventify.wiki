@@ -22,13 +22,17 @@ Je veux me porter volontaire,
 Afin de superviser un événement.
 
 En tant qu'administrateur,  
-Je veux valider les événements proposés,  
+Je veux valider des événements proposés,  
 Afin de les afficher sur la page du site.
 
 En tant qu'administrateur,  
-Je veux gérer les utilisateurs,  
-Afin de changer leur rôle ou les bannir.
+Je veux refuser des événements proposés,  
+Afin de ne garder que ceux que j'approuve.
 
 En tant qu'administrateur,  
-Je veux refuser les événements proposés,  
-Afin de les afficher sur la page du site.
+Je veux changer les rôles des utilisateurs,  
+Afin de les rendre administrateurs/organisateurs/simples membres.
+
+En tant qu'administrateur,  
+Je veux bannir les utilisateurs,  
+Afin de les empêcher d'accéder au site.
