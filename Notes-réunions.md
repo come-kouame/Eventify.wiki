@@ -66,8 +66,8 @@ Les objectifs fixés ont bien été réalisé. Nous avons préparé le terrain p
 ### Mardi 17/03
 
 
-**Présenciel :** Alexis, Come, Louis \
-**Distanciel :** Personne \
+**Présenciel :** Come, Louis, Kamelia \
+**Distanciel :** Alexis \
 **Objectifs :**
 - Commencer Jalon 3
 - Configurer VM
