@@ -5,7 +5,7 @@ Front : Next.js
 
 Back : 
 Spring  
-Java 24  
+Java 21  
 Maven
 
 BD : PostgreSQL
