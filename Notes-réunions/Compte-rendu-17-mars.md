@@ -14,5 +14,5 @@ L’équipe a progressé sur l’intégration de la base de données et sa valid
 - Louis : Travail sur le front.  
 - Alexis : Mise en ligne d'une BDD primitive et développement d'une BDD plus complète.  
 - Kamélia : Mise en place de SonarQube en local avec Docker et transfert via SCP.  
-- Côme : backend pour récupérer depuis la base de données.  
-- Lidia : mise à jour du wiki.
+- Côme : Backend pour récupérer depuis la base de données.  
+- Lidia : Mise à jour du wiki.
