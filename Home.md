@@ -27,7 +27,7 @@ Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mi
   * Choix des [technos utilisées](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalon-2/Technos-utilisees)
   * Organisation et répartition des rôles
 * [Jalon 3](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-3)
-  * À venir...
+  * Mise en place de la VM ([Connexion](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalon-3/Connexion-VM))
 * [Jalon 4](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-4)
   * À venir...
 * [Jalon 5](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-5)
