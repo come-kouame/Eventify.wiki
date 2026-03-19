@@ -2,7 +2,7 @@
 
 ## Prérequis
 
-Avant de commencer, assurez-vous d’être déjà **[connecté à la VM](#connexion-a-la-vm)**.
+Avant de commencer, assurez-vous d’être déjà **[connecté à la VM](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-3/Connexion-VM)**.
 
 ## Accès à PostgreSQL
 
