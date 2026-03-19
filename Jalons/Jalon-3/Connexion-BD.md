@@ -2,7 +2,7 @@
 
 ## Prérequis
 
-Avant de commencer, assurez-vous d’être **déjà connecté à la VM**.
+Avant de commencer, assurez-vous d’être déjà **[connecté à la VM](#connexion-a-la-vm)**.
 
 ## Accès à PostgreSQL
 
