@@ -29,6 +29,7 @@ Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mi
 * [Jalon 3](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-3)
   * Mise en place de la VM ([Connexion](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalon-3/Connexion-VM))
   * Mise en place de la BD ([Connexion](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalon-3/Connexion-BD))
+  * Mise en place de SonarQube ([Tutoriel](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalon-3/Installation-SonarQube))
 * [Jalon 4](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-4)
   * À venir...
 * [Jalon 5](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-5)
