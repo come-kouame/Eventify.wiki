@@ -20,7 +20,7 @@ Exécutez ensuite la commande suivante :
 psql -U eventify_user -d eventify_db -h localhost
 ```
 
-Signification des options
+Signification des options :
 
 -U eventify_user : utilisateur PostgreSQL
 
@@ -28,7 +28,8 @@ Signification des options
 
 -h localhost : connexion au serveur PostgreSQL local sur la VM
 
-Mot de passe
+
+Mot de passe :
 
 Lorsque le terminal vous demande le mot de passe, entrez :
 ```
