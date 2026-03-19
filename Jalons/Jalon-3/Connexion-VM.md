@@ -16,11 +16,16 @@ Dans votre terminal, exécutez la commande suivante :
 
 ```bash
 ssh -i chemin/vers/votre/cle p2xxxxxx@192.168.75.28
+```
 
 Lors de la première connexion, il est possible que le message suivant apparaisse :
 
+```
 Are you sure you want to continue connecting (yes/no/[fingerprint])?
+```
 
 Dans ce cas, tapez :
 
+```
 yes
+```
