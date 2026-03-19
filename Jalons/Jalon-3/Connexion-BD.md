@@ -35,7 +35,7 @@ Mot de passe :
 password
 ```
 
-Remarques
+Remarques :
 
 Lorsque vous tapez le mot de passe, rien ne s’affiche à l’écran : c’est normal.
 
