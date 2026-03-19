@@ -5,7 +5,8 @@ title: Compte rendu 17 mars
 Présentiel : Côme, Louis, Kamelia  
 Distanciel : Alexis, Lidia  
 
-**Résumé de l’avancement**  
+**Résumé de l’avancement** 
+
 L’équipe a progressé sur l’intégration de la base de données et sa validation, ainsi que sur la mise en place des premiers tests (Hello World) et le début du script d’intégration continue. En parallèle, une installation de SonarQube a été réalisée en local afin de préparer l’analyse du code.  
 
 **Avancement par membre**  
