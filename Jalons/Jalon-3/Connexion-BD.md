@@ -31,7 +31,6 @@ Signification des options :
 
 Mot de passe :
 
-Lorsque le terminal vous demande le mot de passe, entrez :
 ```
 password
 ```
