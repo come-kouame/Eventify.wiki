@@ -1,29 +1,37 @@
-Mise en place SonarQube
-IMPORTANT : La configuration est** déjà faite pour le projet**. Vous n'avez rien à installer ni configurer. À chaque push sur dev ou main, l'analyse se lance automatiquement. Vous pouvez consulter les résultats sur https://sonar.info.univ-lyon1.fr avec votre compte universitaire.
-Instance utilisée : https://sonar.info.univ-lyon1.fr (accessible via eduroam ou VPN Lyon 1)
-1. Création d'un projet sur SonarQube
+# Mise en place SonarQube
 
-Se connecter avec son compte universitaire et créer un projet avec la clé eventify
+> **IMPORTANT : La configuration est déjà faite pour le projet.**
+> Vous n'avez rien à installer ni configurer. À chaque push sur `dev` ou `main`,
+> l'analyse se lance automatiquement. Vous pouvez consulter les résultats sur
+> https://sonar.info.univ-lyon1.fr avec votre compte universitaire.
 
-2. Générer un token
+**Instance utilisée** : https://sonar.info.univ-lyon1.fr
+*(accessible via eduroam ou VPN Lyon 1)*
 
-Mon compte → Security → Generate Token
-Type : Project Analysis Token
-Copier le token généré
+---
 
-3. Ajouter le token dans GitLab
+## 1. Création d'un projet sur SonarQube
+- Se connecter avec son compte universitaire
+- Créer un projet avec la clé `eventify`
 
-Settings → CI/CD → Variables
-Clé : SONAR_TOKEN, valeur : le token, cocher "Masked"
+## 2. Générer un token
+- Mon compte → **Security** → **Generate Token**
+- Type : **Project Analysis Token**
+- Copier le token généré (il ne sera plus affiché ensuite plus tard)
 
-4. Fichier sonar-project.properties à la racine du repo :
-propertiessonar.projectKey=eventify
+## 3. Ajouter le token dans GitLab
+- **Settings** → **CI/CD** → **Variables**
+- Clé : `SONAR_TOKEN`, valeur : le token, cocher **"Masked"**
+
+## 4. Fichier `sonar-project.properties` à la racine du repo
+```properties
+sonar.projectKey=eventify
 sonar.projectName=Eventify
 sonar.sources=.
 sonar.exclusions=node_modules/**,.next/**,target/**
 sonar.java.binaries=.
-5. Resultats:
+```
 
-À chaque push sur dev ou main le pipeline tourne automatiquement
-Résultats visibles sur https://sonar.info.univ-lyon1.fr
-
+## 5. Résultats
+- À chaque push sur `dev` ou `main`, le pipeline tourne automatiquement
+- Résultats visibles sur https://sonar.info.univ-lyon1.fr
