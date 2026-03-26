@@ -1,6 +1,6 @@
 * Démarrage technique
 * Mise en place de la VM **FAIT** : [Connexion VM](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-3/Connexion-BD)
-* Mise en place des scripts de CI/CD
+* Mise en place des scripts de CI/CD : [Intégration Continue](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-3/Int%C3%A9gration-continue)
 * Mise en place de SonarQube **FAIT** : [Installation SonarQube](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-3/Installation-SonarQube)
 * Jalon 3 :
   * Test individuel (manuel) de chaque élément de l'architecture
