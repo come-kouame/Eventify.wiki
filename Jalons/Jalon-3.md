@@ -4,7 +4,7 @@
 * Mise en place de SonarQube : **FAIT**
 * Jalon 3 :
   * Test individuel (manuel) de chaque élément de l'architecture
-  * Déploiement d'un "Hello world" permettant d'afficher une entrée (simple) de la base de données dans l'interface web.
+  * Déploiement d'un "Hello world" permettant d'afficher une entrée (simple) de la base de données dans l'interface web. **FAIT**
   * Maj du wiki avec pointeurs techniques
     * How-to intégration continue pour tous les membres de l'équipe.
     * Outils et frameworks/bibliothèques utilisées par le groupe
