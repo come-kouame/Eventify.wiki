@@ -72,3 +72,14 @@ Les objectifs fixés ont bien été réalisé. Nous avons préparé le terrain p
 - Commencer Jalon 3
 - Configurer VM
 - Mettre en place l'intégration continue
+
+[Page du compte rendu](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions/Compte-rendu-17-mars)
+
+### Vendredi 20/03  
+[Page du compte rendu](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions/Compte-rendu-20-mars)
+
+### Mardi 24/03  
+[Page du compte rendu](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions/Compte-rendu-24-mars)
+
+### Jeudi 26/03  
+[Page du compte rendu](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions/Compte-rendu-26-mars)
