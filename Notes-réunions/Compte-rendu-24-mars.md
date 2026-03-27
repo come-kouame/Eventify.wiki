@@ -1,5 +1,6 @@
 **Présence:**  
 Présentiel : Côme, Louis
+Distanciel : Personne
 
 \
 **Avancement par membre**  
