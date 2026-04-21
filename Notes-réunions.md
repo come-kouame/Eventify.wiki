@@ -83,3 +83,9 @@ Les objectifs fixés ont bien été réalisé. Nous avons préparé le terrain p
 
 ### Jeudi 26/03  
 [Page du compte rendu](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions/Compte-rendu-26-mars)
+
+### Vendredi 27/03
+[Page du compte rendu](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions/Compte-rendu-26-mars)
+
+### Mardi 21/04
+[Page du compte rendu](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions/Compte-rendu-21-avril)
