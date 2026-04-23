@@ -202,7 +202,9 @@ deploy-front:
 
 ---
 ## Accès
+```
 Frontend Next.js via http://192.168.75.28 
+```
 ---
 
 ## Commandes utiles sur la VM
