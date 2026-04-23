@@ -96,7 +96,7 @@ gitlabci ALL=(ALL) NOPASSWD: /bin/systemctl restart frontend
 nginx est déjà installé sur la VM. Il permet d'accéder au frontend via le port 80 (port standard HTTP) au lieu du port 3000 qui bloque.
 
 ```
-sudo nano /etc/nginx/sites-available/frontend
+sudo nano /etc/nginx/sites-available/https.conf
 ```
 
 Contenu :
@@ -120,7 +120,7 @@ server {
 Activer la configuration :
 
 ```
-sudo ln -s /etc/nginx/sites-available/frontend /etc/nginx/sites-enabled/
+sudo ln -s /etc/nginx/sites-available/https.conf /etc/nginx/sites-enabled/
 sudo nginx -t
 sudo systemctl restart nginx
 ```
@@ -172,6 +172,6 @@ deploy-front:
 ---
 ## Accès
 ```
-Frontend Next.js via http://192.168.75.28 
+Frontend Next.js via https://192.168.75.28 
 ```
 ---
