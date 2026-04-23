@@ -37,11 +37,13 @@ Le frontend Eventify est développé en Next. L'objectif est de le déployer aut
 
 ## Architecture mise en place
 1 - Push sur Git déclenche : 
+
 a)- GitLab CI/CD (serveurs GitLab)
 - npm install
 - npm run build
 - scp : envoi des fichiers compilés sur la VM
 - ssh : redémarrage du service
+
 b)- VM (192.168.75.28)
    - systemd lance Next.js (port 3000)
    - nginx redirige le port 80 vers 3000
