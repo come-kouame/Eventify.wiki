@@ -1,5 +1,7 @@
 # Groupe G16 - Eventify
 
+Lien du site : https://192.168.75.28/
+
 Eventify est une application Web destiné aux BDE afin de gérer leurs évènements \
 Objectifs :
 
