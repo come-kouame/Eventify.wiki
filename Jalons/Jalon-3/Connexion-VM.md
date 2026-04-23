@@ -70,16 +70,16 @@ node --version
 
 ### 2. Créer le dossier de déploiement
 
-```bash
+```
 sudo mkdir -p /opt/frontend
 sudo chown gitlabci:gitlabci /opt/frontend
 ```
 
-Le dossier appartient à `gitlabci` car c'est le compte utilisé par le pipeline CI/CD pour déposer les fichiers.
+Le dossier appartient à `gitlabci` user de pipeline CI/CD pour déposer les fichiers.
 
 ### 3. Créer le service systemd
 
-```bash
+```
 sudo nano /etc/systemd/system/frontend.service
 ```
 
@@ -105,14 +105,14 @@ WantedBy=multi-user.target
 
 Activer le service :
 
-```bash
+```
 sudo systemctl daemon-reload
 sudo systemctl enable frontend
 ```
 
 ### 4. Autoriser gitlabci à redémarrer le service sans mot de passe
 
-```bash
+```
 sudo visudo
 ```
 
@@ -126,7 +126,7 @@ gitlabci ALL=(ALL) NOPASSWD: /bin/systemctl restart frontend
 
 nginx est déjà installé sur la VM. Il permet d'accéder au frontend via le port 80 (port standard HTTP) au lieu du port 3000 qui est bloqué par le réseau de l'université.
 
-```bash
+```
 sudo nano /etc/nginx/sites-available/frontend
 ```
 
@@ -150,7 +150,7 @@ server {
 
 Activer la configuration :
 
-```bash
+```
 sudo ln -s /etc/nginx/sites-available/frontend /etc/nginx/sites-enabled/
 sudo nginx -t
 sudo systemctl restart nginx
