@@ -1,4 +1,4 @@
-# 2 - Déploiement du Frontend Next.js sur la VM
+# Déploiement du Frontend Next.js sur la VM
 
 Le frontend Eventify est développé en Next. L'objectif est de le déployer automatiquement sur la VM (`192.168.75.28`) à chaque push sur Git, via le pipeline CI/CD GitLab.(La VM est un environnement de production, elle ne doit pas servir à faire tourner des builds lourds.)
 
