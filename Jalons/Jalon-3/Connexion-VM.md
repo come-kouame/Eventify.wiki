@@ -36,7 +36,7 @@ Le frontend Eventify est développé en Next. L'objectif est de le déployer aut
 ---
 
 ## Architecture mise en place
-1 - Push sur Git déclenche : 
+- Push sur Git déclenche : 
 
 a)- GitLab CI/CD (serveurs GitLab)
 - npm install
@@ -46,27 +46,26 @@ a)- GitLab CI/CD (serveurs GitLab)
 
 b)- VM (192.168.75.28)
    - systemd lance Next.js (port 3000)
-   - nginx redirige le port 80 vers 3000
+   - nginx redirige le port 80 vers 3000 
+
 Le frontend est accessible via http://192.168.75.28 
----
+
 ## Prérequis
 
 - Être connecté à la VM en SSH
 - Avoir accès à `sudo` sur la VM
 - Avoir la variable `CI_SSH_KEY` configurée dans GitLab CI/CD
 
----
-
 ## Étapes de configuration (Aleardy done)
 
 ### 1. Installer Node.js 20 sur la VM
 Next.js 16 nécessite Node.js >= 20 pour cela : 
 
-```bash
+```
 sudo apt install -y ca-certificates curl
 curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 sudo apt install -y nodejs
-node --version  # doit afficher v20.x.x
+node --version
 ```
 
 ### 2. Créer le dossier de déploiement
