@@ -124,7 +124,7 @@ gitlabci ALL=(ALL) NOPASSWD: /bin/systemctl restart frontend
 
 ### 5. Configurer nginx comme reverse proxy
 
-nginx est déjà installé sur la VM. Il permet d'accéder au frontend via le port 80 (port standard HTTP) au lieu du port 3000 qui est bloqué par le réseau de l'université.
+nginx est déjà installé sur la VM. Il permet d'accéder au frontend via le port 80 (port standard HTTP) au lieu du port 3000 qui bloque.
 
 ```
 sudo nano /etc/nginx/sites-available/frontend
@@ -180,7 +180,7 @@ deploy-front:
 **Ce que fait ce job :**
 1. Utilise une image Node.js 20
 2. Installe les dépendances (`npm ci`)
-3. Build le frontend (`npm run build`) — génère le dossier `.next`
+3. Build le frontend (`npm run build`): génère le dossier `.next`
 4. Envoie les fichiers compilés sur la VM via `scp`
 5. Se connecte en SSH et redémarre le service `frontend`
 
@@ -204,24 +204,20 @@ deploy-front:
 
 ---
 ## Accès
-Frontend Next.js | http://192.168.75.28 |
+Frontend Next.js via http://192.168.75.28 
 ---
 
 ## Commandes utiles sur la VM
 
-```bash
+```
 # Statut du frontend
 sudo systemctl status frontend
-
 # Redémarrer le frontend
 sudo systemctl restart frontend
-
 # Voir les logs du frontend
 journalctl -u frontend -f
-
 # Statut de nginx
 sudo systemctl status nginx
-
 # Statut de Tomcat (backend)
 sudo systemctl status tomcat
 ```
