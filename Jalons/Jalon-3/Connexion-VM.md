@@ -160,7 +160,13 @@ sudo systemctl restart nginx
 
 ## Configuration CI/CD
 
-Le fichier `.gitlab-ci.yml` a été mis à jour avec un nouveau job `deploy-front` :
+Le fichier `.gitlab-ci.yml` a été mis à jour avec un nouveau job `deploy-front` qui: 
+
+1. Utilise une image Node.js 20
+2. Installe les dépendances (`npm ci`)
+3. Build le frontend (`npm run build`): génère le dossier `.next`
+4. Envoie les fichiers compilés sur la VM via `scp`
+5. Se connecte en SSH et redémarre le service `frontend`
 
 ```yaml
 deploy-front:
@@ -176,14 +182,6 @@ deploy-front:
     - scp -o StrictHostKeyChecking=no -i $CI_SSH_KEY -r .next package.json package-lock.json gitlabci@192.168.75.28:/opt/frontend/
     - ssh -o StrictHostKeyChecking=no -i $CI_SSH_KEY gitlabci@192.168.75.28 "cd /opt/frontend && npm install --omit=dev && sudo systemctl restart frontend"
 ```
-
-**Ce que fait ce job :**
-1. Utilise une image Node.js 20
-2. Installe les dépendances (`npm ci`)
-3. Build le frontend (`npm run build`): génère le dossier `.next`
-4. Envoie les fichiers compilés sur la VM via `scp`
-5. Se connecte en SSH et redémarre le service `frontend`
-
 ---
 
 ## Bugs rencontrés et solutions
@@ -212,12 +210,16 @@ Frontend Next.js via http://192.168.75.28
 ```
 # Statut du frontend
 sudo systemctl status frontend
+
 # Redémarrer le frontend
 sudo systemctl restart frontend
+
 # Voir les logs du frontend
 journalctl -u frontend -f
+
 # Statut de nginx
 sudo systemctl status nginx
+
 # Statut de Tomcat (backend)
 sudo systemctl status tomcat
 ```
