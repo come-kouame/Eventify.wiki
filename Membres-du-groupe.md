@@ -4,3 +4,5 @@ BOURBITA Fedi - P2210844 - fedi.bourbita@etu.univ-lyon1.fr - NUM DE TEL \
 KOUAME Côme - P2209838 - come.kouame@etu.univ-lyon1.fr - 06.48.36.47.08 \
 LORTON Alexis - P2103267 - alexis.lorton@etu.univ-lyon1.fr - 07.85.65.92.81 \
 MOREL Louis - P2100444 - louis.morel@etu.univ-lyon1.fr - 06.12.72.78.77
+
+[Groupe de discussion](https://chat.info.univ-lyon1.fr/mif10-2025/channels/g16)
