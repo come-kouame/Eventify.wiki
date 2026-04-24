@@ -2,7 +2,7 @@
 Présentiel : Louis, Alexis, Côme, Lidia  
 Distanciel : Kamelia, Fedi
 
-Avancement :  
+Avancement :
 - Louis travaille sur la partie requêtage HTTP
 - Kamelia travaille sur la partie session utilisateur
 - Lidia et Fedi travaillent sur l'écriture de tests
