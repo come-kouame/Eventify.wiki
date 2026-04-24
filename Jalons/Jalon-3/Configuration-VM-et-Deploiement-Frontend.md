@@ -102,23 +102,7 @@ nginx est déjà installé sur la VM. Il permet d'accéder au frontend via le po
 sudo nano /etc/nginx/sites-available/https.conf
 ```
 
-Contenu :
-
-```nginx
-server {
-    listen 80;
-    server_name 192.168.75.28;
-
-    location / {
-        proxy_pass http://localhost:3000;
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection 'upgrade';
-        proxy_set_header Host $host;
-        proxy_cache_bypass $http_upgrade;
-    }
-}
-```
+[Fichiers de configuration](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-3/Configuration-VM-et-Deploiement-Frontend/Fichiers-de-configuration-VM)
 
 Activer la configuration :
 
@@ -128,32 +112,6 @@ sudo nginx -t
 sudo systemctl restart nginx
 ```
 
----
-
-## Configuration CI/CD
-
-Le fichier `.gitlab-ci.yml` a été mis à jour avec un nouveau job `deploy-front` qui: 
-
-1. Utilise une image Node.js 20
-2. Installe les dépendances (`npm ci`)
-3. Build le frontend (`npm run build`): génère le dossier `.next`
-4. Envoie les fichiers compilés sur la VM via `scp`
-5. Se connecte en SSH et redémarre le service `frontend`
-
-```yaml
-deploy-front:
-  stage: deploy
-  image: node:20-alpine
-  before_script:
-    - chmod 400 $CI_SSH_KEY
-    - apk add openssh-client
-  script:
-    - cd frontend
-    - npm ci
-    - npm run build
-    - scp -o StrictHostKeyChecking=no -i $CI_SSH_KEY -r .next package.json package-lock.json gitlabci@192.168.75.28:/opt/frontend/
-    - ssh -o StrictHostKeyChecking=no -i $CI_SSH_KEY gitlabci@192.168.75.28 "cd /opt/frontend && npm install --omit=dev && sudo systemctl restart frontend"
-```
 ---
 
 ## Bugs rencontrés et solutions
