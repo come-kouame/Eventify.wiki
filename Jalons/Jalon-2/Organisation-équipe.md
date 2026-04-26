@@ -2,12 +2,12 @@
 title: Organisation de l'équipe
 ---
 # Rôles des membres de l'équipe
-**Front, UX-UI, design** : MOREL Louis  
-**VM, Intégration continue, Back-end** : KOUAME Côme  
-**Base de donnée, Back-end** : LORTON Alexis  
-**Sonarqube** : BELKACEMI Kamelia  
-**User Stories, cas d'utilisation et diagrammes UML** : BOURBITA FEDI  
-**Testing** : AMOURA Lidia  
+| **Front, UX-UI, design** | MOREL Louis |
+| **VM, Intégration continue, Back-end** | KOUAME Côme |
+| **Base de donnée, Back-end** | LORTON Alexis |
+| **Sonarqube** | BELKACEMI Kamelia |
+| **User Stories, cas d'utilisation et diagrammes UML** | BOURBITA FEDI |
+| **Testing** | AMOURA Lidia |  
 
 # Organisation interne de l'équipe
 On travaille dans une version simplifiée de la méthode agile (c'est-à-dire qu'on ne suit pas strictement les modalités de cette méthode).
