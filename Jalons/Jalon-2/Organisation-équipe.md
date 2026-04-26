@@ -8,7 +8,7 @@ title: Organisation de l'équipe
 | **VM, Intégration continue, Back-end** | KOUAME Côme |
 | **Base de donnée, Back-end** | LORTON Alexis |
 | **Sonarqube** | BELKACEMI Kamelia |
-| **User Stories, cas d'utilisation et diagrammes UML** | BOURBITA FEDI |
+| **User Stories, cas d'utilisation et diagrammes UML** | BOURBITA Fedi |
 | **Testing** | AMOURA Lidia |  
 
 # Organisation interne de l'équipe
