@@ -49,6 +49,7 @@ Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mi
 * [Jalon 6](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-6)
   * [Guide d'utilisation](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-6/Guide-d'utilisation)
   * [Documentation Technique](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-6/Documentation-Technique)
+  * [Page pour la démo](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-6/D%C3%A9mo)
 
 * [Notes de réunion](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions)
 
