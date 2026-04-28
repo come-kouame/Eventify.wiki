@@ -57,9 +57,7 @@ Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mi
 
 * [Labels](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Labels)
 
-* [Idées design](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Id%C3%A9es/Id%C3%A9es-structure?redirected_from=Id%C3%A9es-design)
-
-* [Idées structure](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Id%C3%A9es/Id%C3%A9es-structure?redirected_from=Id%C3%A9es-structure)
+* [Idées](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Id%C3%A9es)
 
 ---
 
