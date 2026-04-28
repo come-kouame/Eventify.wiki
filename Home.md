@@ -52,8 +52,6 @@ Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mi
   * À venir...  
 
 * [Notes de réunion](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions)
-  * 19/02/26  
-  * À venir...  
 
 * [Labels](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Labels)
 
