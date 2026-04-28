@@ -3,7 +3,7 @@
 * Démo sur VM
 * Soutenances
 * Jalon 6 :
-  * Guide d'utilisation sur le wiki
+  * [Guide d'utilisation](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-6/Guide-d'utilisation) sur le wiki
   * MàJ de l'architecture
   * Documentation technique
 
