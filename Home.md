@@ -11,8 +11,6 @@ Eventify est une application web destinée aux BDE afin de gérer leurs événem
 - Gérer les inscriptions des participants  
 - Mettre à disposition un mur de bloc-notes  
 - Décrire un événement (nom, lieu, dates, prix, etc.)  
-- Créer des sondages  
-- ... À venir  
 
 L'application cherche à aider les membres d'une association dans l'organisation d'événements, qu’ils soient organisateurs ou simples membres.
 
@@ -43,13 +41,14 @@ Liste des [membres du groupe](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mi
   * Mise en place de l’intégration continue ([Tutoriel](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalon-3/Mise-en-place-integration-continue))  
 
 * [Jalon 4](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-4)
-  * À venir...  
 
 * [Jalon 5](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-5)
-  * À venir...  
+  * [Tickets traités](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-5/Tickets-trait%C3%A9s) 
+  * [Extrait de Sonarqube](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-5/Extrait-Sonarqube)
 
 * [Jalon 6](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-6)
-  * À venir...  
+  * [Guide d'utilisation](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-6/Guide-d'utilisation)
+  * [Documentation Technique](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Jalons/Jalon-6/Documentation-Technique)
 
 * [Notes de réunion](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/wikis/Notes-r%C3%A9unions)
 
