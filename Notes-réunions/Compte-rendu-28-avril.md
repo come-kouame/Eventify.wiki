@@ -1,5 +1,3 @@
-Présence :
-
 Présentiel : Louis, Alexis, Côme, Kamelia, Fedi, Lidia
 
 Réorganisation / Avancement des tâches :
@@ -15,3 +13,6 @@ Kamelia travaille sur le déploiement et la configuration (CI, SonarQube)
 Lidia continue les tests backend
 
 Fedi participe aux tests et à la validation du projet
+
+
+Nous avons fait le point sur les tâches qu'il reste à faire avant la fin de la journée, et nous avons commencé la préparation de la soutenance.
