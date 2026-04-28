@@ -1,0 +1,1 @@
+[Issue Board](https://forge.univ-lyon1.fr/mif10-g16-2025-2026/mif10-g16-2025-2026-eventify/-/boards)
