@@ -58,6 +58,3 @@ Voici les flux (workflows) principaux gérés par l'API :
 ### C. Évolution d'un compte
 
 Si un utilisateur souhaite devenir Organisateur ou Administrateur, une action spécifique sur l'API (via les méthodes d'attribution de rôles) mettra à jour son compte en lui liant de nouvelles permissions, lui ouvrant ainsi accès à la création ou à la modération d'événements.
-
-```
-```
