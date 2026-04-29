@@ -1,6 +1,6 @@
 **Présence:**  
 Présentiel : Côme, Louis
-Distanciel : Personne
+Distanciel : Personne \
 Absence justifiée (Rattrapages) : Kamelia
 
 \
