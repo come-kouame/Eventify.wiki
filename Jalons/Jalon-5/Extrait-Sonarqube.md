@@ -14,7 +14,7 @@ Dans notre projet, SonarQube est intégré au pipeline d’intégration continue
 |20/04|        |        |        |        |        |        
 |27/04 |        |        |        |        |        |        
 ### Semaine 4
-
+![sonarWeek4](uploads/494000d9d9945c9547dbed2ccd7257b2/sonarWeek4.jpeg){width=852 height=600}
 ### Semaine 5
 ![sonarWeek5](uploads/bc55e06382d23d78ec2a45ef4bf9cd08/sonarWeek5.jpeg){width=900 height=281}
 ### Semaine 6
