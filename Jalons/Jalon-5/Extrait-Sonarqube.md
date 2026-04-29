@@ -14,7 +14,7 @@ Dans notre projet, SonarQube est intégré au pipeline d’intégration continue
 |20/04| 0.0%       |   C     |      A  |     0.0%    |     A   |        
 |27/04 |     60.9%   |  C      |   A     |     0.0%    |      A  |  
 
-**Note** : La couverture affichait 0.0% durant les deux premières semaines car les tests unitaires ont été rédigés lors de la dernière semaine de développement.      
+  
 - ### Semaine 4
 ![sonarWeek4P1](uploads/883b934497aae1674184b35d4b6ae0c1/sonarWeek4P1.jpeg){width=900 height=286}
 
@@ -22,6 +22,7 @@ Dans notre projet, SonarQube est intégré au pipeline d’intégration continue
 
 - ### Semaine 5
 ![sonarWeek5](uploads/bc55e06382d23d78ec2a45ef4bf9cd08/sonarWeek5.jpeg){width=900 height=281}
+**Note** : La couverture affichait 0.0% durant les deux premières semaines car les tests unitaires ont été rédigés lors de la dernière semaine de développement.    
 - ### Semaine 6
 ![sonarWeek6](uploads/08ee35cca363ec773455f91dd65e8bac/sonarWeek6.jpeg){width=900 height=337}
  
