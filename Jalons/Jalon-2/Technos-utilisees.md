@@ -1,7 +1,9 @@
 ---
 title: Technos utilisees
 ---
-Front : Next.js
+Front : 
+Next.js
+TailWindCSS
 
 Back : 
 Spring  
