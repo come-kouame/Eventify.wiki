@@ -9,8 +9,7 @@ Dans notre projet, SonarQube est intégré au pipeline d’intégration continue
 
 ## Évolution des métriques
 | Phase|Coverage|Reliability|Security |Duplicaions |Maintainability 
-| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|23/03|        |        |        |        |        |        |
-|20/04|        |        |        |        |        |        |
-|27/04 |        |        |        |        |        |        |
-|          |        |        |        |        |        |        |
+| ------ | ------ | ------ | ------ | ------ | ------ | 
+|23/03|        |        |        |        |        |        
+|20/04|        |        |        |        |        |        
+|27/04 |        |        |        |        |        |        
