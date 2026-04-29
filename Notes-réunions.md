@@ -68,6 +68,7 @@ Les objectifs fixés ont bien été réalisé. Nous avons préparé le terrain p
 
 **Présenciel :** Come, Louis, Kamelia \
 **Distanciel :** Alexis \
+**Absence justifiée** (préparation des rattrapages) : Kamelia
 **Objectifs :**
 - Commencer Jalon 3
 - Configurer VM
