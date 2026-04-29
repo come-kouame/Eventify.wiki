@@ -2,6 +2,8 @@
 Présentiel : Côme, Louis
 \
 Distanciel : Alexis 
+\
+Absence justifiée (préparation des rattrapages) : Kamelia
 
 \
 **Avancement par membre**  
