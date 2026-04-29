@@ -22,7 +22,8 @@ Dans notre projet, SonarQube est intégré au pipeline d’intégration continue
 
 - ### Semaine 5
 ![sonarWeek5](uploads/bc55e06382d23d78ec2a45ef4bf9cd08/sonarWeek5.jpeg){width=900 height=281}
-**Note** : La couverture affichait 0.0% durant les deux premières semaines car les tests unitaires ont été rédigés lors de la dernière semaine de développement.    
+
 - ### Semaine 6
 ![sonarWeek6](uploads/08ee35cca363ec773455f91dd65e8bac/sonarWeek6.jpeg){width=900 height=337}
- 
+
+**Note** : On observe une amélioration notable de la couverture de tests en fin de projet, passant de 0 % à 60,9 %, suite à l’ajout de tests unitaires.
