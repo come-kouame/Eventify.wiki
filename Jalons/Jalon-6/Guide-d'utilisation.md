@@ -16,7 +16,20 @@ Pour exécuter l'API Eventify sur votre machine locale, suivez ces étapes :
    ```
 4. L'API sera alors accessible par défaut à l'adresse locale : `http://localhost:8080`.
 
-## 2. Les Rôles Utilisateurs
+## 2. Démarrage du Front (Local)
+
+Pour exécuter le Front sur votre machine locale, suivez ces étapes :
+
+1. Depuis la racine du projet, allez dans le dossier `frontend`.
+2. Assurez vous de bien run l'API en local, ou que la VM contenant l'API tourne bien.
+3. lancez l'application :
+   ```bash
+   npm run dev
+   ```
+
+4. Le site sera alors accessible par défaut à l'adresse locale : `http://localhost:3000`.
+
+## 3. Les Rôles Utilisateurs
 
 L'API gère différents niveaux de privilèges pour garantir la sécurité des actions :
 
@@ -24,7 +37,7 @@ L'API gère différents niveaux de privilèges pour garantir la sécurité des a
 * 🎪 **Organisateur :** Possède les droits d'un Utilisateur classique, mais peut également proposer et gérer ses propres événements (dates, prix, nombre de places).
 * 🛡️ **Administrateur :** Le rôle suprême. Il a le pouvoir de valider ou refuser les événements créés par les organisateurs, et de modérer la plateforme.
 
-## 3. Scénarios d'utilisation classiques
+## 4. Scénarios d'utilisation classiques
 
 Voici les flux (workflows) principaux gérés par l'API :
 
