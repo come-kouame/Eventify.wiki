@@ -10,9 +10,9 @@ Dans notre projet, SonarQube est intégré au pipeline d’intégration continue
 ## Évolution des métriques
 | Phase|Coverage|Reliability|Security |Duplicaions |Maintainability 
 | ------ | ------ | ------ | ------ | ------ | ------ | 
-|23/03|   0.0%     |        |        |        |        |        
-|20/04| 0.0%       |        |        |        |        |        
-|27/04 |     60.9%   |        |        |        |        |        
+|23/03|   0.0%     |        |        |0.0%         |        |        
+|20/04| 0.0%       |        |        |     0.0%    |        |        
+|27/04 |     60.9%   |        |        |     0.0%    |        |        
 - ### Semaine 4
 ![sonarWeek4P1](uploads/883b934497aae1674184b35d4b6ae0c1/sonarWeek4P1.jpeg){width=900 height=286}
 
