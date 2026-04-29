@@ -5,6 +5,5 @@ Dans notre projet, SonarQube est intégré au pipeline d’intégration continue
 
 - **Projet** : `eventify-api`
 - **Dashboard** : https://sonar.info.univ-lyon1.fr/dashboard?id=eventify
-- **Version** : `0.0.1-SNAPSHOT`
-\
+- **Version** : `0.0.1-SNAPSHOT`\
 ## Évolution des métriques
