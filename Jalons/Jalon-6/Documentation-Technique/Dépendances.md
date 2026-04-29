@@ -14,7 +14,7 @@ L'API **Eventify** est construite sur l'écosystème **Java 21** et le framework
 ## 3. Dépendances Frontend
 * **`npm`** : Gère les paquets pour JavaScript. Il permet de compiler et lancer le projet. Il permet aussi d'installer les autres dépendances.
 * **`next`** : Le framework de react que nous utilisons dans l'entièreté du front (affichage, gestion des requêtes...).
-* **`tailwindcss`** : Framework utility-first compatible avec react qui permet de designer de manière fluide et rapide
+* **`tailwindcss`** : Framework utility-first compatible avec react qui permet de designer de manière fluide et rapide.
 
 
 ## 4. Utilitaires et Tests
