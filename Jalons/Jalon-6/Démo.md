@@ -2,6 +2,10 @@
 
 Jeudi 30 avril, 17h30 - SALLE TD007
 
+## Lien de la VM utilisé pour la démo
+
+https://192.168.75.28
+
 ## Déroulé de la démo
 
 Démonstration des différentes fonctionnalitées : 
