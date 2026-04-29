@@ -1,5 +1,3 @@
----
-
 # Guide d'Utilisation - Eventify API
 
 Bienvenue dans le guide d'utilisation d'**Eventify**, la plateforme de gestion et de participation à des événements. Ce guide vous expliquera comment lancer l'API et comprendre les parcours utilisateurs principaux.
@@ -14,7 +12,7 @@ Pour exécuter l'API Eventify sur votre machine locale, suivez ces étapes :
 
    ```bash
    mvn spring-boot:run
-   ```
+
 4. L'API sera alors accessible par défaut à l'adresse locale : `http://localhost:8080`.
 
 ## 2. Démarrage du Front (Local)
@@ -61,4 +59,5 @@ Voici les flux (workflows) principaux gérés par l'API :
 
 Si un utilisateur souhaite devenir Organisateur ou Administrateur, une action spécifique sur l'API (via les méthodes d'attribution de rôles) mettra à jour son compte en lui liant de nouvelles permissions, lui ouvrant ainsi accès à la création ou à la modération d'événements.
 
----
+```
+```
