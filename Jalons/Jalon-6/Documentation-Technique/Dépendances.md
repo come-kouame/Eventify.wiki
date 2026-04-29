@@ -11,7 +11,13 @@ L'API **Eventify** est construite sur l'écosystème **Java 21** et le framework
 * **`spring-boot-starter-data-jpa`** : Permet l'interaction avec la base de données via la norme JPA/Hibernate. Simplifie la création de requêtes via des *Repositories* (ex: `UtilisateurRepository`).
 * **`postgresql`** (scope `runtime`) : Le driver officiel PostgreSQL, qui permet à l'application Java de dialoguer avec la base de données relationnelle en production.
 
-## 3. Utilitaires et Tests
+## 3. Dépendances Frontend
+* **`npm`** : Gère les paquets pour JavaScript. Il permet de compiler et lancer le projet. Il permet aussi d'installer les autres dépendances.
+* **`next`** : Le framework de react que nous utilisons dans l'entièreté du front (affichage, gestion des requêtes...).
+* **`tailwindcss`** : Framework utility-first compatible avec react qui permet de designer de manière fluide et rapide
+
+
+## 4. Utilitaires et Tests
 * **`lombok`** : Librairie de génération de code automatique (getters, setters, constructeurs) lors de la compilation, permettant d'alléger considérablement le code source.
 * **`spring-boot-starter-test`** (scope `test`) : Inclut les frameworks de tests comme JUnit 5 et Mockito. Ces librairies ne sont pas incluses dans la version finale du projet, uniquement lors des phases de développement et de CI.
 * **`jacoco-maven-plugin`** : Plugin Maven générant des rapports de couverture de code (Code Coverage) pour s'assurer que les tests valident bien l'ensemble du projet.
