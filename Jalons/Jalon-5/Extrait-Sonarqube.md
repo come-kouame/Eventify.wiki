@@ -28,7 +28,7 @@ Dans notre projet, SonarQube est intégré au pipeline d’intégration continue
 
 **Note** : On observe une amélioration notable de la couverture de tests en fin de projet, passant de 0 % à 60,9 %, suite à l’ajout de tests unitaires.
 
-**Quality Gate : Failed — conditions non satisfaites**
+**Quality Gate : Failed - conditions non satisfaites**
 - Couverture nouveau code : 60.9% < 80.0% requis
 - Reliability Rating : C < A requis
 
