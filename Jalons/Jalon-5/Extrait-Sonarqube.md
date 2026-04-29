@@ -1,6 +1,6 @@
 ## Présentation
 
-Nous avons utilisé SonarQube afin d’évaluer la qualité du code du projet Eventify à partir de la quatrième semaine de développement. L'analyse couvre la couverture de tests, les bugs, les vulnérabilités, les code smells et les duplications.
+Nous avons utilisé SonarQube afin d’évaluer la qualité du code du projet Eventify à partir de la quatrième semaine de développement. L'analyse couvre **la couverture de tests, les bugs, les vulnérabilités, les code smells et les duplications**.
 Dans notre projet, SonarQube est intégré au pipeline d’intégration continue afin d’analyser automatiquement le code à chaque push.
 
 - **Projet** : `eventify-api`
